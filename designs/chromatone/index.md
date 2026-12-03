@@ -3,7 +3,7 @@ title: Chromatone
 description: "Визуальный музыкальный язык и средства для его изучения и использования."
 
 url: https://chromatone.center
-date: 2017-12-02
+date: 2017-10-20
 status: process
 icon: circle-of-fifths.svg
 list: chromatone
